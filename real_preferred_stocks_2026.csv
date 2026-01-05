@@ -1,0 +1,291 @@
+symbol,name,current_price,call_price,dividend_rate,years_to_call
+BAC-PL,Bank of America Corp 7.25% Series L,24.50,25.00,1.8125,3.5
+BAC-PK,Bank of America Corp 7.25% Series K,24.75,25.00,1.8125,4.2
+C-PJ,Citigroup Inc 7.125% Series J,24.20,25.00,1.7813,3.8
+WFC-PL,Wells Fargo & Co 7.50% Series L,25.10,25.00,1.8750,2.5
+JPM-PC,JPMorgan Chase & Co 6.75% Series C,25.30,25.00,1.6875,4.1
+GS-PA,Goldman Sachs Group Inc 6.375% Series A,24.85,25.00,1.5938,3.3
+MS-PE,Morgan Stanley 7.125% Series E,25.05,25.00,1.7813,2.8
+USB-PA,U.S. Bancorp 6.50% Series A,24.60,25.00,1.6250,4.5
+PSA-PA,Public Storage 5.75% Series A,23.40,25.00,1.4375,5.2
+DLR-PJ,Digital Realty Trust 5.875% Series J,23.15,25.00,1.4688,4.8
+O-PL,Realty Income Corp 5.375% Series L,22.80,25.00,1.3438,5.5
+ARCC-PA,Ares Capital Corp 6.00% Series A,23.50,25.00,1.5000,3.9
+MAIN-PA,Main Street Capital Corp 6.125% Series A,23.75,25.00,1.5313,3.2
+HTGC-PA,Hercules Capital Inc 6.25% Series A,23.20,25.00,1.5625,4.3
+PSEC-PA,Prospect Capital Corp 6.95% Series A,22.10,25.00,1.7375,2.9
+EFC-PB,Ellington Financial Inc 6.25% Series B,21.50,25.00,1.5625,3.1
+EFC-PA,Ellington Financial Inc 6.75% Series A,22.80,25.00,1.6875,2.7
+NRZ-PA,New Residential Investment 7.50% Series A,21.25,25.00,1.8750,2.4
+TWO-PA,Two Harbors Investment 8.125% Series A,20.50,25.00,2.0313,2.8
+AGNC-PB,AGNC Investment Corp 6.875% Series B,22.40,25.00,1.7188,3.5
+CIM-PA,Chimera Investment Corp 8.00% Series A,20.75,25.00,2.0000,2.6
+MFA-PB,MFA Financial Inc 6.50% Series B,21.90,25.00,1.6250,3.4
+PMT-PA,PennyMac Mortgage 8.00% Series A,21.10,25.00,2.0000,2.5
+MITT-PA,AG Mortgage Investment 8.25% Series A,19.85,25.00,2.0625,2.3
+IVR-PA,Invesco Mortgage Capital 7.75% Series A,20.30,25.00,1.9375,2.7
+MET-PA,MetLife Inc 5.625% Series A,24.90,25.00,1.4063,4.7
+PRU-PA,Prudential Financial 5.625% Series A,24.75,25.00,1.4063,4.9
+AIG-PA,American International Group 5.85% Series A,25.15,25.00,1.4625,3.6
+ALL-PA,Allstate Corp 5.625% Series A,24.55,25.00,1.4063,5.1
+D-PA,Dominion Energy Inc 5.25% Series A,23.70,25.00,1.3125,5.4
+SO-PA,Southern Company 5.25% Series A,23.85,25.00,1.3125,5.3
+DUK-PA,Duke Energy Corp 5.625% Series A,24.30,25.00,1.4063,4.8
+NEE-PN,NextEra Energy Inc 5.65% Series N,24.20,25.00,1.4125,4.6
+SCE-PJ,Southern California Edison 5.375% Series J,23.95,25.00,1.3438,5.0
+TSLX-PA,TPG Specialty Lending 7.50% Series A,21.80,25.00,1.8750,2.9
+TCPC-PA,BlackRock TCP Capital 6.125% Series A,23.35,25.00,1.5313,3.7
+OXSQ-PA,Oxford Square Capital 6.50% Series A,22.75,25.00,1.6250,3.3
+HRZN-PA,Horizon Technology Finance 6.25% Series A,23.10,25.00,1.5625,3.8
+FDUS-PA,Fidus Investment Corp 6.00% Series A,23.60,25.00,1.5000,4.0
+GBDC-PA,Golub Capital BDC 6.125% Series A,23.45,25.00,1.5313,3.9
+OCSL-PA,Oaktree Specialty Lending 6.95% Series A,22.90,25.00,1.7375,3.0
+GAIN-PA,Gladstone Investment 6.375% Series A,23.25,25.00,1.5938,3.6
+GLAD-PA,Gladstone Capital 6.00% Series A,23.55,25.00,1.5000,4.1
+PFLT-PA,PennantPark Floating Rate 6.75% Series A,23.05,25.00,1.6875,3.4
+PNNT-PA,PennantPark Investment 6.25% Series A,23.30,25.00,1.5625,3.7
+SLRC-PA,SLR Investment Corp 6.95% Series A,22.95,25.00,1.7375,3.1
+BBDC-PA,Barings BDC Inc 6.125% Series A,23.40,25.00,1.5313,3.8
+FSK-PA,FS KKR Capital Corp 6.125% Series A,23.50,25.00,1.5313,3.6
+BXSL-PA,Blackstone Secured Lending 6.25% Series A,23.65,25.00,1.5625,3.5
+CGBD-PA,Carlyle Secured Lending 6.125% Series A,23.55,25.00,1.5313,3.7
+ARDC-PA,Ares Dynamic Credit 7.80% Series A,20.90,25.00,1.9500,2.6
+NYMT-PA,New York Mortgage Trust 8.00% Series A,20.60,25.00,2.0000,2.7
+RC-PA,Ready Capital Corp 7.375% Series A,21.40,25.00,1.8438,2.9
+GPMT-PA,Granite Point Mortgage 7.00% Series A,21.75,25.00,1.7500,3.2
+ABR-PD,Arbor Realty Trust 6.25% Series D,22.95,25.00,1.5625,3.5
+ABR-PE,Arbor Realty Trust 7.375% Series E,21.60,25.00,1.8438,2.8
+BXMT-PA,Blackstone Mortgage Trust 6.25% Series A,23.10,25.00,1.5625,3.6
+BXMT-PB,Blackstone Mortgage Trust 5.50% Series B,23.85,25.00,1.3750,4.2
+STWD-PA,Starwood Property Trust 8.25% Series A,20.40,25.00,2.0625,2.5
+STWD-PB,Starwood Property Trust 7.875% Series B,20.85,25.00,1.9688,2.7
+STWD-PC,Starwood Property Trust 7.50% Series C,21.20,25.00,1.8750,2.9
+RITM-PA,Rithm Capital Corp 7.50% Series A,21.35,25.00,1.8750,2.8
+RITM-PB,Rithm Capital Corp 7.125% Series B,21.70,25.00,1.7813,3.0
+RITM-PC,Rithm Capital Corp 6.375% Series C,22.50,25.00,1.5938,3.4
+ORC-PA,Orchid Island Capital 8.50% Series A,19.50,25.00,2.1250,2.2
+ORC-PB,Orchid Island Capital 7.75% Series B,20.15,25.00,1.9375,2.6
+EARN-PA,Ellington Residential 6.75% Series A,22.30,25.00,1.6875,3.3
+CHMI-PA,Cherry Hill Mortgage 8.20% Series A,19.90,25.00,2.0500,2.4
+CHMI-PB,Cherry Hill Mortgage 8.25% Series B,19.75,25.00,2.0625,2.3
+DX-PC,Dynex Capital 7.625% Series C,20.60,25.00,1.9063,2.8
+AGNCO-PA,AGNC Investment Corp 7.00% Series A,22.15,25.00,1.7500,3.2
+AGNCO-PC,AGNC Investment Corp 6.50% Series C,22.60,25.00,1.6250,3.5
+NLY-PF,Annaly Capital Management 6.95% Series F,22.25,25.00,1.7375,3.1
+NLY-PG,Annaly Capital Management 6.50% Series G,22.70,25.00,1.6250,3.4
+NLY-PI,Annaly Capital Management 6.75% Series I,22.45,25.00,1.6875,3.3
+ACRE-PA,Ares Commercial Real Estate 8.25% Series A,20.25,25.00,2.0625,2.4
+ACRE-PB,Ares Commercial Real Estate 8.00% Series B,20.55,25.00,2.0000,2.6
+LADR-PA,Ladder Capital Corp 7.375% Series A,21.50,25.00,1.8438,2.9
+TRTX-PC,TPG RE Finance Trust 6.25% Series C,22.85,25.00,1.5625,3.4
+KREF-PA,KKR Real Estate Finance 6.50% Series A,22.60,25.00,1.6250,3.5
+AJX-PA,Great Ajax Corp 7.25% Series A,21.80,25.00,1.8125,2.9
+FBRT-PE,Franklin BSP Realty Trust 7.50% Series E,21.40,25.00,1.8750,2.8
+VICI-PA,VICI Properties 5.75% Series A,24.15,25.00,1.4375,4.3
+VICI-PB,VICI Properties 5.625% Series B,24.25,25.00,1.4063,4.5
+MPW-PI,Medical Properties Trust 5.625% Series I,20.90,25.00,1.4063,4.8
+MPW-PJ,Medical Properties Trust 6.45% Series J,21.35,25.00,1.6125,3.7
+GLPI-PA,Gaming and Leisure Properties 6.75% Series A,23.20,25.00,1.6875,3.3
+EPR-PC,EPR Properties 5.75% Series C,23.50,25.00,1.4375,4.2
+EPR-PE,EPR Properties 5.75% Series E,23.45,25.00,1.4375,4.3
+SAFE-PG,Safehold Inc 6.00% Series G,22.80,25.00,1.5000,3.8
+WPC-PH,W.P. Carey 6.00% Series H,23.65,25.00,1.5000,3.7
+NNN-PF,National Retail Properties 5.70% Series F,23.90,25.00,1.4250,4.1
+GOOD-PA,Gladstone Commercial 6.00% Series A,23.40,25.00,1.5000,3.9
+GOOD-PB,Gladstone Commercial 6.625% Series B,22.95,25.00,1.6563,3.4
+LAND-PJ,Gladstone Land Corp 6.00% Series J,23.30,25.00,1.5000,3.8
+LAND-PL,Gladstone Land Corp 5.00% Series L,24.10,25.00,1.2500,4.6
+BANFP,BancFirst Corp 6.00% Series A,23.75,25.00,1.5000,3.6
+FCNCP,First Citizens BancShares 5.625% Series A,24.40,25.00,1.4063,4.4
+ZIONP,Zions Bancorp 6.95% Series A,22.85,25.00,1.7375,3.2
+HBANP,Huntington Bancshares 5.875% Series A,24.05,25.00,1.4688,4.2
+RFIP,RiverNorth Flexible 8.00% Series A,20.70,25.00,2.0000,2.7
+PFFA,Virtus Diversified 6.00% Series A,23.55,25.00,1.5000,3.7
+PFFV,Global X Variable Rate 6.75% Series A,22.90,25.00,1.6875,3.3
+CODI-PA,Compass Diversified 7.875% Series A,20.95,25.00,1.9688,2.7
+CODI-PB,Compass Diversified 7.25% Series B,21.55,25.00,1.8125,2.9
+CODI-PC,Compass Diversified 8.00% Series C,20.80,25.00,2.0000,2.6
+SCE-PK,Southern California Edison 5.00% Series K,24.20,25.00,1.2500,4.7
+SCE-PL,Southern California Edison 4.875% Series L,24.35,25.00,1.2188,4.9
+AEP-PB,American Electric Power 6.125% Series B,23.50,25.00,1.5313,3.6
+CMS-PC,CMS Energy Corp 5.625% Series C,24.10,25.00,1.4063,4.3
+CMS-PB,CMS Energy Corp 5.875% Series B,23.85,25.00,1.4688,4.1
+FE-PA,FirstEnergy Corp 6.50% Series A,22.75,25.00,1.6250,3.5
+XEL-PB,Xcel Energy Inc 5.35% Series B,24.05,25.00,1.3375,4.5
+ES-PH,Eversource Energy 5.25% Series H,23.95,25.00,1.3125,4.6
+PPL-PA,PPL Capital Funding 5.90% Series A,23.70,25.00,1.4750,4.0
+PNW-PA,Pinnacle West Capital 6.15% Series A,23.55,25.00,1.5375,3.8
+CWEN-PA,Clearway Energy 7.75% Series A,21.10,25.00,1.9375,2.8
+NI-PB,NiSource Inc 6.50% Series B,22.80,25.00,1.6250,3.4
+SOJC,Southern Company 4.95% Series C,24.25,25.00,1.2375,4.8
+SOLN,Southern Company 5.25% Series N,23.90,25.00,1.3125,4.7
+TRP-PE,TC Energy Corp 5.50% Series E,23.15,25.00,1.3750,4.4
+TRP-PF,TC Energy Corp 5.75% Series F,22.95,25.00,1.4375,4.2
+ENB-PA,Enbridge Inc 6.375% Series A,22.60,25.00,1.5938,3.5
+ENB-PB,Enbridge Inc 6.75% Series B,22.35,25.00,1.6875,3.3
+BIP-PA,Brookfield Infrastructure 6.25% Series A,23.25,25.00,1.5625,3.6
+BIP-PB,Brookfield Infrastructure 5.125% Series B,24.15,25.00,1.2813,4.5
+BEP-PA,Brookfield Renewable 6.50% Series A,22.70,25.00,1.6250,3.5
+BEP-PB,Brookfield Renewable 6.25% Series B,22.95,25.00,1.5625,3.6
+BIPC-PA,Brookfield Infrastructure Corp 6.25% Series A,23.30,25.00,1.5625,3.7
+BEPC-PA,Brookfield Renewable Corp 6.50% Series A,22.75,25.00,1.6250,3.5
+CSWC-PA,Capital Southwest Corp 7.75% Series A,21.25,25.00,1.9375,2.8
+TPVG-PA,TriplePoint Venture 8.00% Series A,20.50,25.00,2.0000,2.6
+TPVG-PB,TriplePoint Venture 7.875% Series B,20.70,25.00,1.9688,2.7
+NEWT-PA,Newtek Business Services 7.50% Series A,21.45,25.00,1.8750,2.9
+CCAP-PA,Crescent Capital BDC 7.95% Series A,20.85,25.00,1.9875,2.7
+NMFC-PA,New Mountain Finance 6.00% Series A,23.60,25.00,1.5000,3.8
+NMFC-PB,New Mountain Finance 6.125% Series B,23.50,25.00,1.5313,3.7
+PNMAC-PA,PennyMac Financial 8.125% Series A,20.40,25.00,2.0313,2.5
+RWAY-PA,Runway Growth Finance 8.00% Series A,20.75,25.00,2.0000,2.6
+ORCC-PA,Owl Rock Capital Corp 6.00% Series A,23.55,25.00,1.5000,3.8
+ORCC-PB,Owl Rock Capital Corp 5.75% Series B,23.75,25.00,1.4375,4.0
+BCSF-PA,Bain Capital Specialty 7.125% Series A,21.90,25.00,1.7813,3.0
+TRIN-PA,Trinity Capital 7.875% Series A,20.90,25.00,1.9688,2.7
+TRIN-PB,Trinity Capital 7.00% Series B,22.05,25.00,1.7500,3.1
+MFIC-PA,MidCap Financial 6.125% Series A,23.45,25.00,1.5313,3.7
+AAIC-PB,Arlington Asset Investment 7.00% Series B,21.95,25.00,1.7500,3.0
+AAIC-PC,Arlington Asset Investment 6.625% Series C,22.30,25.00,1.6563,3.2
+CMO-PE,Capstead Mortgage 7.50% Series E,21.15,25.00,1.8750,2.8
+NYMTZ,New York Mortgage Trust 7.875% Series F,20.75,25.00,1.9688,2.7
+NYMTN,New York Mortgage Trust 7.00% Series G,21.60,25.00,1.7500,3.0
+ARR-PC,ARMOUR Residential REIT 7.00% Series C,21.85,25.00,1.7500,3.1
+MFA-PC,MFA Financial Inc 6.875% Series C,22.05,25.00,1.7188,3.1
+AGNCP,AGNC Investment Corp 7.75% Series E,20.90,25.00,1.9375,2.6
+AGNCN,AGNC Investment Corp 7.00% Series D,22.10,25.00,1.7500,3.0
+AGNCM,AGNC Investment Corp 6.875% Series F,22.20,25.00,1.7188,3.1
+TWO-PB,Two Harbors Investment 7.25% Series B,21.70,25.00,1.8125,3.0
+TWO-PC,Two Harbors Investment 7.625% Series C,21.40,25.00,1.9063,2.9
+NRZ-PB,New Residential Investment 7.125% Series B,21.55,25.00,1.7813,3.0
+NRZ-PC,New Residential Investment 7.50% Series C,21.30,25.00,1.8750,2.9
+NRZ-PD,New Residential Investment 6.875% Series D,22.15,25.00,1.7188,3.2
+RWT-PA,Redwood Trust 8.00% Series A,20.60,25.00,2.0000,2.6
+RWT-PB,Redwood Trust 7.625% Series B,20.95,25.00,1.9063,2.8
+MITT-PB,AG Mortgage Investment 8.00% Series B,20.10,25.00,2.0000,2.5
+MITT-PC,AG Mortgage Investment 8.25% Series C,19.90,25.00,2.0625,2.4
+CIM-PB,Chimera Investment Corp 8.00% Series B,20.80,25.00,2.0000,2.6
+CIM-PC,Chimera Investment Corp 7.75% Series C,21.05,25.00,1.9375,2.7
+CIM-PD,Chimera Investment Corp 8.00% Series D,20.70,25.00,2.0000,2.6
+PMT-PB,PennyMac Mortgage 8.125% Series B,20.35,25.00,2.0313,2.5
+IVR-PB,Invesco Mortgage Capital 7.50% Series B,20.55,25.00,1.8750,2.8
+IVR-PC,Invesco Mortgage Capital 7.75% Series C,20.40,25.00,1.9375,2.7
+GPMT-PB,Granite Point Mortgage 7.125% Series B,21.60,25.00,1.7813,2.9
+GPMT-PC,Granite Point Mortgage 7.00% Series C,21.70,25.00,1.7500,3.0
+RC-PB,Ready Capital Corp 7.50% Series B,21.30,25.00,1.8750,2.9
+RC-PC,Ready Capital Corp 6.20% Series C,22.80,25.00,1.5500,3.5
+NYMT-PB,New York Mortgage Trust 7.875% Series B,20.65,25.00,1.9688,2.7
+NYMT-PC,New York Mortgage Trust 6.875% Series C,21.90,25.00,1.7188,3.1
+BXMT-PC,Blackstone Mortgage Trust 6.50% Series C,22.55,25.00,1.6250,3.4
+BXMT-PD,Blackstone Mortgage Trust 5.375% Series D,23.90,25.00,1.3438,4.3
+STWD-PD,Starwood Property Trust 7.875% Series D,20.80,25.00,1.9688,2.7
+STWD-PE,Starwood Property Trust 7.50% Series E,21.15,25.00,1.8750,2.9
+STWD-PF,Starwood Property Trust 8.00% Series F,20.55,25.00,2.0000,2.6
+RITM-PD,Rithm Capital Corp 7.00% Series D,21.85,25.00,1.7500,3.0
+ABR-PF,Arbor Realty Trust 6.25% Series F,22.90,25.00,1.5625,3.5
+LADR-PB,Ladder Capital Corp 7.50% Series B,21.35,25.00,1.8750,2.9
+AJX-PB,Great Ajax Corp 7.25% Series B,21.75,25.00,1.8125,2.9
+KREF-PB,KKR Real Estate Finance 6.50% Series B,22.65,25.00,1.6250,3.5
+TRTX-PD,TPG RE Finance Trust 6.25% Series D,22.80,25.00,1.5625,3.4
+ACRE-PC,Ares Commercial Real Estate 7.75% Series C,20.90,25.00,1.9375,2.7
+CHMI-PC,Cherry Hill Mortgage 8.00% Series C,20.05,25.00,2.0000,2.5
+ORC-PC,Orchid Island Capital 8.375% Series C,19.60,25.00,2.0938,2.3
+DX-PD,Dynex Capital 7.50% Series D,20.75,25.00,1.8750,2.8
+EARN-PB,Ellington Residential 6.75% Series B,22.25,25.00,1.6875,3.3
+FBRT-PF,Franklin BSP Realty Trust 7.25% Series F,21.55,25.00,1.8125,2.9
+FBRT-PG,Franklin BSP Realty Trust 7.50% Series G,21.35,25.00,1.8750,2.8
+FSCO-PA,FS Credit Opportunities 7.875% Series A,20.95,25.00,1.9688,2.7
+GAIN-PB,Gladstone Investment 6.00% Series B,23.50,25.00,1.5000,3.8
+GAIN-PC,Gladstone Investment 5.00% Series C,24.05,25.00,1.2500,4.5
+GLAD-PB,Gladstone Capital 6.375% Series B,23.20,25.00,1.5938,3.6
+GLAD-PC,Gladstone Capital 6.00% Series C,23.45,25.00,1.5000,3.9
+ARCC-PB,Ares Capital Corp 6.00% Series B,23.55,25.00,1.5000,3.8
+MAIN-PB,Main Street Capital Corp 6.00% Series B,23.70,25.00,1.5000,3.7
+HTGC-PB,Hercules Capital Inc 6.25% Series B,23.25,25.00,1.5625,3.7
+PSEC-PB,Prospect Capital Corp 6.25% Series B,22.85,25.00,1.5625,3.4
+TSLX-PB,TPG Specialty Lending 7.00% Series B,22.15,25.00,1.7500,3.1
+TCPC-PB,BlackRock TCP Capital 6.125% Series B,23.40,25.00,1.5313,3.7
+OXSQ-PB,Oxford Square Capital 6.75% Series B,22.60,25.00,1.6875,3.4
+HRZN-PB,Horizon Technology Finance 6.25% Series B,23.15,25.00,1.5625,3.7
+FDUS-PB,Fidus Investment Corp 6.00% Series B,23.55,25.00,1.5000,3.8
+GBDC-PB,Golub Capital BDC 6.00% Series B,23.50,25.00,1.5000,3.8
+OCSL-PB,Oaktree Specialty Lending 6.875% Series B,22.85,25.00,1.7188,3.3
+PFLT-PB,PennantPark Floating Rate 6.75% Series B,23.00,25.00,1.6875,3.4
+PNNT-PB,PennantPark Investment 6.00% Series B,23.40,25.00,1.5000,3.8
+SLRC-PB,SLR Investment Corp 6.875% Series B,22.90,25.00,1.7188,3.3
+BBDC-PB,Barings BDC Inc 6.125% Series B,23.35,25.00,1.5313,3.7
+FSK-PB,FS KKR Capital Corp 6.00% Series B,23.55,25.00,1.5000,3.8
+BXSL-PB,Blackstone Secured Lending 6.25% Series B,23.60,25.00,1.5625,3.6
+CGBD-PB,Carlyle Secured Lending 6.00% Series B,23.50,25.00,1.5000,3.8
+NMFC-PC,New Mountain Finance 5.75% Series C,23.80,25.00,1.4375,4.1
+ORCC-PC,Owl Rock Capital Corp 5.875% Series C,23.70,25.00,1.4688,4.0
+BCSF-PB,Bain Capital Specialty 7.00% Series B,22.05,25.00,1.7500,3.1
+TRIN-PC,Trinity Capital 7.00% Series C,22.00,25.00,1.7500,3.1
+MFIC-PB,MidCap Financial 6.00% Series B,23.50,25.00,1.5000,3.8
+CSWC-PB,Capital Southwest Corp 7.75% Series B,21.20,25.00,1.9375,2.8
+TPVG-PC,TriplePoint Venture 7.875% Series C,20.75,25.00,1.9688,2.7
+NEWT-PB,Newtek Business Services 7.375% Series B,21.50,25.00,1.8438,2.9
+CCAP-PB,Crescent Capital BDC 7.875% Series B,20.90,25.00,1.9688,2.7
+RWAY-PB,Runway Growth Finance 7.50% Series B,21.40,25.00,1.8750,2.9
+SCE-PM,Southern California Edison 5.45% Series M,23.85,25.00,1.3625,4.4
+SCE-PN,Southern California Edison 5.00% Series N,24.15,25.00,1.2500,4.6
+AEP-PC,American Electric Power 6.00% Series C,23.60,25.00,1.5000,3.8
+D-PB,Dominion Energy Inc 5.375% Series B,23.60,25.00,1.3438,4.4
+D-PC,Dominion Energy Inc 5.25% Series C,23.75,25.00,1.3125,4.5
+SO-PB,Southern Company 5.25% Series B,23.80,25.00,1.3125,4.6
+DUK-PB,Duke Energy Corp 5.75% Series B,24.00,25.00,1.4375,4.3
+DUK-PC,Duke Energy Corp 5.625% Series C,24.25,25.00,1.4063,4.4
+NEE-PO,NextEra Energy Inc 5.279% Series O,23.95,25.00,1.3198,4.5
+NEE-PP,NextEra Energy Inc 6.219% Series P,23.40,25.00,1.5548,3.9
+FE-PB,FirstEnergy Corp 6.45% Series B,22.80,25.00,1.6125,3.5
+XEL-PC,Xcel Energy Inc 5.50% Series C,23.90,25.00,1.3750,4.4
+ES-PI,Eversource Energy 5.45% Series I,23.85,25.00,1.3625,4.4
+PPL-PB,PPL Capital Funding 6.00% Series B,23.60,25.00,1.5000,3.8
+PNW-PB,Pinnacle West Capital 6.00% Series B,23.65,25.00,1.5000,3.8
+BAC-PM,Bank of America Corp 6.30% Series M,24.35,25.00,1.5750,4.0
+BAC-PN,Bank of America Corp 6.00% Series N,24.50,25.00,1.5000,3.9
+C-PK,Citigroup Inc 6.875% Series K,24.05,25.00,1.7188,3.7
+C-PS,Citigroup Inc 5.95% Series S,24.30,25.00,1.4875,4.1
+WFC-PQ,Wells Fargo & Co 6.625% Series Q,24.20,25.00,1.6563,3.8
+WFC-PR,Wells Fargo & Co 6.85% Series R,24.10,25.00,1.7125,3.7
+JPM-PD,JPMorgan Chase & Co 6.10% Series D,24.45,25.00,1.5250,3.9
+JPM-PJ,JPMorgan Chase & Co 6.75% Series J,24.25,25.00,1.6875,3.8
+GS-PD,Goldman Sachs Group Inc 6.50% Series D,24.30,25.00,1.6250,3.8
+GS-PK,Goldman Sachs Group Inc 6.375% Series K,24.40,25.00,1.5938,3.9
+MS-PF,Morgan Stanley 6.875% Series F,24.15,25.00,1.7188,3.7
+MS-PI,Morgan Stanley 6.375% Series I,24.35,25.00,1.5938,3.9
+MS-PK,Morgan Stanley 6.875% Series K,24.10,25.00,1.7188,3.7
+USB-PH,U.S. Bancorp 6.50% Series H,24.55,25.00,1.6250,4.0
+PNC-PP,PNC Financial Services 6.125% Series P,24.40,25.00,1.5313,3.9
+PNC-PQ,PNC Financial Services 6.20% Series Q,24.35,25.00,1.5500,3.9
+TFC-PR,Truist Financial Corp 5.80% Series R,24.20,25.00,1.4500,4.1
+TFC-PS,Truist Financial Corp 5.85% Series S,24.15,25.00,1.4625,4.1
+COF-PJ,Capital One Financial 6.70% Series J,24.05,25.00,1.6750,3.7
+COF-PK,Capital One Financial 6.00% Series K,24.45,25.00,1.5000,3.9
+RF-PB,Regions Financial Corp 6.375% Series B,24.30,25.00,1.5938,3.9
+KEY-PJ,KeyCorp 6.125% Series J,24.35,25.00,1.5313,3.9
+CFG-PD,Citizens Financial Group 6.35% Series D,24.25,25.00,1.5875,3.9
+MTB-PH,M&T Bank Corp 6.45% Series H,24.20,25.00,1.6125,3.9
+FITB-PI,Fifth Third Bancorp 6.625% Series I,24.15,25.00,1.6563,3.8
+STT-PG,State Street Corp 6.70% Series G,24.10,25.00,1.6750,3.8
+BK-PC,Bank of New York Mellon 6.244% Series C,24.25,25.00,1.5610,3.9
+MET-PB,MetLife Inc 5.875% Series B,24.70,25.00,1.4688,4.2
+MET-PE,MetLife Inc 5.625% Series E,24.80,25.00,1.4063,4.3
+PRU-PB,Prudential Financial 5.70% Series B,24.65,25.00,1.4250,4.2
+PRU-PC,Prudential Financial 5.625% Series C,24.70,25.00,1.4063,4.3
+AIG-PB,American International Group 5.85% Series B,25.10,25.00,1.4625,3.7
+ALL-PB,Allstate Corp 5.75% Series B,24.50,25.00,1.4375,4.1
+ALL-PC,Allstate Corp 5.10% Series C,24.65,25.00,1.2750,4.5
+TRV-PB,Travelers Companies 6.125% Series B,24.35,25.00,1.5313,3.9
+TRV-PC,Travelers Companies 5.90% Series C,24.45,25.00,1.4750,4.0
+CB-PB,Chubb Ltd 6.00% Series B,24.50,25.00,1.5000,3.9
+PFG-PB,Principal Financial 6.00% Series B,24.45,25.00,1.5000,3.9
+AFL-PB,Aflac Inc 6.45% Series B,24.25,25.00,1.6125,3.9
+LNC-PB,Lincoln National 6.75% Series B,24.10,25.00,1.6875,3.8
+PSA-PB,Public Storage 5.60% Series B,23.55,25.00,1.4000,4.2
+PSA-PC,Public Storage 5.40% Series C,23.70,25.00,1.3500,4.3
+PSA-PD,Public Storage 5.15% Series D,23.95,25.00,1.2875,4.5
+DLR-PK,Digital Realty Trust 5.85% Series K,23.25,25.00,1.4625,4.1
+DLR-PL,Digital Realty Trust 5.25% Series L,23.80,25.00,1.3125,4.4
+O-PM,Realty Income Corp 5.375% Series M,22.85,25.00,1.3438,5.4
+O-PN,Realty Income Corp 5.05% Series N,23.50,25.00,1.2625,4.7
+

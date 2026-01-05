@@ -1,0 +1,52 @@
+symbol,name,current_price,call_price,dividend_rate,years_to_call,ytc_percent
+ORC-PA,Orchid Island Capital 8.50% Series A,19.50,25.00,2.1250,2.2,10.90
+ORC-PC,Orchid Island Capital 8.375% Series C,19.60,25.00,2.0938,2.3,10.68
+CHMI-PB,Cherry Hill Mortgage 8.25% Series B,19.75,25.00,2.0625,2.3,10.44
+MITT-PA,AG Mortgage Investment 8.25% Series A,19.85,25.00,2.0625,2.4,10.39
+MITT-PC,AG Mortgage Investment 8.25% Series C,19.90,25.00,2.0625,2.4,10.36
+CHMI-PA,Cherry Hill Mortgage 8.20% Series A,19.90,25.00,2.0500,2.4,10.30
+ACRE-PA,Ares Commercial Real Estate 8.25% Series A,20.25,25.00,2.0625,2.4,10.19
+STWD-PA,Starwood Property Trust 8.25% Series A,20.40,25.00,2.0625,2.5,10.11
+PMT-PB,PennyMac Mortgage 8.125% Series B,20.35,25.00,2.0313,2.5,9.98
+CHMI-PC,Cherry Hill Mortgage 8.00% Series C,20.05,25.00,2.0000,2.5,9.98
+PNMAC-PA,PennyMac Financial 8.125% Series A,20.40,25.00,2.0313,2.5,9.96
+MITT-PB,AG Mortgage Investment 8.00% Series B,20.10,25.00,2.0000,2.5,9.95
+TWO-PA,Two Harbors Investment 8.125% Series A,20.50,25.00,2.0313,2.8,9.91
+TPVG-PA,TriplePoint Venture 8.00% Series A,20.50,25.00,2.0000,2.6,9.76
+STWD-PF,Starwood Property Trust 8.00% Series F,20.55,25.00,2.0000,2.6,9.73
+ACRE-PB,Ares Commercial Real Estate 8.00% Series B,20.55,25.00,2.0000,2.6,9.73
+NYMT-PA,New York Mortgage Trust 8.00% Series A,20.60,25.00,2.0000,2.7,9.71
+RWT-PA,Redwood Trust 8.00% Series A,20.60,25.00,2.0000,2.6,9.71
+RFIP,RiverNorth Flexible 8.00% Series A,20.70,25.00,2.0000,2.7,9.66
+CIM-PD,Chimera Investment Corp 8.00% Series D,20.70,25.00,2.0000,2.6,9.66
+RWAY-PA,Runway Growth Finance 8.00% Series A,20.75,25.00,2.0000,2.6,9.64
+CIM-PA,Chimera Investment Corp 8.00% Series A,20.75,25.00,2.0000,2.6,9.64
+ORC-PB,Orchid Island Capital 7.75% Series B,20.15,25.00,1.9375,2.6,9.62
+CODI-PC,Compass Diversified 8.00% Series C,20.80,25.00,2.0000,2.6,9.62
+CIM-PB,Chimera Investment Corp 8.00% Series B,20.80,25.00,2.0000,2.6,9.62
+IVR-PA,Invesco Mortgage Capital 7.75% Series A,20.30,25.00,1.9375,2.7,9.54
+NYMT-PB,New York Mortgage Trust 7.875% Series B,20.65,25.00,1.9688,2.7,9.53
+CCAP-PA,Crescent Capital BDC 7.95% Series A,20.85,25.00,1.9875,2.7,9.53
+TPVG-PB,TriplePoint Venture 7.875% Series B,20.70,25.00,1.9688,2.7,9.51
+IVR-PC,Invesco Mortgage Capital 7.75% Series C,20.40,25.00,1.9375,2.7,9.50
+TPVG-PC,TriplePoint Venture 7.875% Series C,20.75,25.00,1.9688,2.7,9.49
+NYMTZ,New York Mortgage Trust 7.875% Series F,20.75,25.00,1.9688,2.7,9.49
+PMT-PA,PennyMac Mortgage 8.00% Series A,21.10,25.00,2.0000,2.5,9.48
+STWD-PD,Starwood Property Trust 7.875% Series D,20.80,25.00,1.9688,2.7,9.47
+STWD-PB,Starwood Property Trust 7.875% Series B,20.85,25.00,1.9688,2.7,9.44
+TRIN-PA,Trinity Capital 7.875% Series A,20.90,25.00,1.9688,2.7,9.42
+CCAP-PB,Crescent Capital BDC 7.875% Series B,20.90,25.00,1.9688,2.7,9.42
+CODI-PA,Compass Diversified 7.875% Series A,20.95,25.00,1.9688,2.7,9.40
+FSCO-PA,FS Credit Opportunities 7.875% Series A,20.95,25.00,1.9688,2.7,9.40
+ARDC-PA,Ares Dynamic Credit 7.80% Series A,20.90,25.00,1.9500,2.6,9.33
+AGNCP,AGNC Investment Corp 7.75% Series E,20.90,25.00,1.9375,2.6,9.27
+ACRE-PC,Ares Commercial Real Estate 7.75% Series C,20.90,25.00,1.9375,2.7,9.27
+DX-PC,Dynex Capital 7.625% Series C,20.60,25.00,1.9063,2.8,9.25
+CIM-PC,Chimera Investment Corp 7.75% Series C,21.05,25.00,1.9375,2.7,9.20
+CWEN-PA,Clearway Energy 7.75% Series A,21.10,25.00,1.9375,2.8,9.18
+CSWC-PB,Capital Southwest Corp 7.75% Series B,21.20,25.00,1.9375,2.8,9.14
+IVR-PB,Invesco Mortgage Capital 7.50% Series B,20.55,25.00,1.8750,2.8,9.12
+CSWC-PA,Capital Southwest Corp 7.75% Series A,21.25,25.00,1.9375,2.8,9.12
+RWT-PB,Redwood Trust 7.625% Series B,20.95,25.00,1.9063,2.8,9.10
+DX-PD,Dynex Capital 7.50% Series D,20.75,25.00,1.8750,2.8,9.04
+
